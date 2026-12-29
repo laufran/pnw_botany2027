@@ -3,7 +3,7 @@
 Website for the Pacific Northwest Systematic Botany Symposium at Friday Harbor Laboratories, San Juan Island, September 3-5, 2027.
 
 ## Still to add
-- Organizers, sponsors and contact email
+- Update ferry schedule & fares once summer schedules posted
 - Registration form, fees and deadlines
 - Program
 - Flyer
