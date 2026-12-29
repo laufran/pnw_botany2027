@@ -1,4 +1,4 @@
-# PNW Botany 2027
+# PNW Systematic Botany 2027
 
 Website for the Pacific Northwest Systematic Botany Symposium at Friday Harbor Laboratories, San Juan Island, September 3-5, 2027.
 
